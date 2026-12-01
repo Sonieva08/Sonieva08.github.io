@@ -1,22 +1,23 @@
-﻿PORTFOLIO = {
+﻿
+const PORTFOLIO = {
   profile: {
     name: "Sonieva Oliviera ALPHONSE",
     title: "Développeur de solutions numériques | Informatique & Cybersécurité",
-    intro: "Je conçois des applications et des solutions numériques en associant développement logiciel, réflexion fonctionnelle et intérêt pour la cybersécurité. À travers mes projets académiques et personnels, j’explore la création d’outils utiles, la gestion des systèmes d’information et les enjeux de sécurité. Je suis ouvert aux opportunités professionnelles, aux stages et aux collaborations qui me permettront de contribuer à des projets concrets et de renforcer mes compétences.",
+    intro: "Je conçois des applications et des solutions numériques en associant développement logiciel, réflexion fonctionnelle et intérêt pour la cybersécurité. À travers mes projets académiques et personnels, j'explore la création d'outils utiles, la gestion des systèmes d'information et les enjeux de sécurité. Je suis ouvert aux opportunités professionnelles, aux stages et aux collaborations qui me permettront de contribuer à des projets concrets et de renforcer mes compétences.",
     availability: "Ouvert aux opportunités professionnelles, stages et collaborations",
     photo: "images/profile/photo.jpg",
-    logo: "images/profile/logo.png",
+    logo: "images/profile/logo.webp",
     contactText: "Vous avez une opportunité, un projet ou souhaitez échanger autour des technologies ? Contactez-moi.",
     about: [
       {
         icon: "school",
         title: "Parcours",
-        text: "Titulaire d’une Licence en Sciences Informatiques à l’Université de Technologie d’Haïti (UNITECH) et en fin de parcours de DESS en cybersécurité dans le cadre du programme UNITECH–BRH."
+        text: "Titulaire d'une Licence en Sciences Informatiques à l'Université de Technologie d'Haïti (UNITECH) et en fin de parcours de DESS en cybersécurité dans le cadre du programme UNITECH–BRH."
       },
       {
         icon: "terminal",
         title: "Ce que je fais",
-        text: "Développement d’applications, conception de solutions numériques, systèmes d’information, réseaux et découverte des pratiques de cybersécurité."
+        text: "Développement d'applications, conception de solutions numériques, systèmes d'information, réseaux et découverte des pratiques de cybersécurité."
       },
       {
         icon: "lightbulb",
@@ -73,7 +74,7 @@
     },
     {
       category: "Réseaux",
-      icon: "hub",
+      icon: "network",
       description: "Configuration et observation des réseaux",
       items: [
         "Cisco Packet Tracer",
@@ -85,7 +86,7 @@
     },
     {
       category: "Systèmes",
-      icon: "dns",
+      icon: "server",
       description: "Environnements et administration",
       items: [
         "Windows",
@@ -113,7 +114,7 @@
     {
       name: "GestFloreChicGirlsStore",
       badge: "Application web",
-      icon: "storefront",
+      icon: "shopping-bag",
       summary: "Application web de gestion des stocks et des ventes pour une boutique de vêtements, réalisée dans le cadre du projet de fin d'études de Licence.",
       problem: "Le suivi manuel des produits et des ventes pouvait entraîner des erreurs, des ruptures de stock et un manque de visibilité sur les opérations.",
       role: "Projet réalisé en binôme : analyse des besoins, conception et développement de fonctionnalités de gestion.",
@@ -146,8 +147,8 @@
     {
       name: "LajanAnsanm",
       badge: "Projet personnel",
-      icon: "groups",
-      summary: "Plateforme numérique destinée à faciliter l’organisation des groupes de cotisation (sòl/tontine), le suivi des échéances et l’historique des contributions déclarées.",
+      icon: "users",
+      summary: "Plateforme numérique destinée à faciliter l'organisation des groupes de cotisation (sòl/tontine), le suivi des échéances et l'historique des contributions déclarées.",
       problem: "Le suivi des membres, des cotisations, des échéances et des opérations peut devenir difficile lorsque tout est géré manuellement.",
       role: "Initiateur du projet et travail sur le cadrage, les fonctionnalités et l'expérience d'utilisation.",
       features: [
@@ -189,11 +190,9 @@
         "Déblocage progressif des niveaux",
         "Suivi des performances et profil utilisateur"
       ],
-      security: "Authentification sécurisée par Firebase Auth, sauvegarde des données dans Firestore, gestion des accès par rôles.",
+      security: "Authentification sécurisée par Firebase Auth, sauvegarde des données dans Firestore et gestion des accès.",
       challenges: "Synchroniser les données en temps réel, gérer les niveaux d'XP et les transitions entre les écrans.",
-      tech: [
-        // À compléter avec les technologies réellement utilisées
-      ],
+      tech: [],
       images: [
         "images/projects/levelup/logo.png",
         "images/projects/levelup/login.png",
@@ -204,14 +203,14 @@
         "images/projects/levelup/result.png",
         "images/projects/levelup/profile.png"
       ],
-      github: "",
+      github: "https://github.com/Sonieva08/LevelUpQuiz",
       demo: ""
     },
 
     {
       name: "Analyse des risques des systèmes de paiement",
       badge: "Projet académique",
-      icon: "security",
+      icon: "shield-check",
       summary: "Étude des risques de cybersécurité associés aux systèmes de paiement en Haïti et réflexion sur des mesures de protection.",
       problem: "Les systèmes de paiement doivent protéger les données, assurer l'intégrité des transactions et contribuer à la continuité des services.",
       role: "Travail de recherche, identification des actifs, analyse des menaces et vulnérabilités, scénarios de risques et architecture de simulation.",
@@ -267,16 +266,20 @@
     {
       title: "DESS en cybersécurité",
       org: "Université de Technologie d'Haïti (UNITECH) / BRH",
-      period: "Mars 2025 – décembre 2026 (en cours)",
+      period: "Mars 2025 – décembre 2026",
       description: "Spécialisation en cybersécurité dans le cadre du programme TIC-HAITI–BRH–UNITECH. Diplôme attendu fin décembre 2026.",
-      tags: ["Cybersécurité"]
+      tags: [
+        "Cybersécurité"
+      ]
     },
     {
       title: "Licence en Sciences Informatiques",
       org: "Université de Technologie d'Haïti (UNITECH)",
       period: "2020–2024",
       description: "Formation universitaire en informatique.",
-      tags: ["Informatique"]
+      tags: [
+        "Informatique"
+      ]
     }
   ]
 };
