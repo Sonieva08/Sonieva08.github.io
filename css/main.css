@@ -1260,8 +1260,8 @@ img {
 ========================================= */
 
 .footer {
-    background: var(--navy);
-    color: white;
+    background: #f1f5fb;
+    color: var(--ink);
     padding: 55px 0 25px;
 }
 
@@ -1274,11 +1274,11 @@ img {
 }
 
 .footer .logo {
-    color: white;
+    color: var(--ink);
 }
 
 .footer-brand p {
-    color: #bdc8db;
+    color: #52627c;
     font-size: .9rem;
     margin-top: 12px;
 }
@@ -1290,12 +1290,12 @@ img {
 }
 
 .footer-socials .social-link {
-    color: #e0e8f5;
-    border-color: #32405e;
+    color: #344054;
+    border-color: #d5deed;
 }
 
 .footer-socials .social-link:hover {
-    color: white;
+    color: var(--primary);
     border-color: #89a9ff;
 }
 
@@ -1303,16 +1303,16 @@ img {
     display: flex;
     justify-content: space-between;
     align-items: center;
-    border-top: 1px solid #33415f;
+    border-top: 1px solid #d5deed;
     padding-top: 22px;
-    color: #bac5d8;
+    color: #52627c;
     font-size: .82rem;
 }
 
 .back-to-top {
     width: 42px;
     height: 42px;
-    border: 1px solid #40506f;
+    border: 1px solid #c5d0e0;
     border-radius: 12px;
     display: flex;
     align-items: center;
@@ -1374,6 +1374,10 @@ img {
 
 @media(max-width:780px) {
 
+    .header {
+        backdrop-filter: none;
+    }
+
     .section {
         padding: 80px 0;
     }
@@ -1406,6 +1410,8 @@ img {
         flex-direction: column;
         padding: 25px;
         z-index: 1200;
+        overflow-y: auto;
+        overscroll-behavior: contain;
         transform: translateX(100%);
         visibility: hidden;
         transition: transform .3s, visibility .3s;
